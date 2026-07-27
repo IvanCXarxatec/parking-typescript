@@ -1,0 +1,11 @@
+INFORME DE PAGOS DE RESIDENTES
+
+MATRÍCULA | TIEMPO ESTACIONADO | CANTIDAD A PAGAR
+-------------------------------------------------
+1111AAA | 0.18 minutos | 0.00 €
+2222BBB | 0.10 minutos | 0.00 €
+
+Observación:
+Este informe se ha generado como ejemplo de prueba durante la ejecución de la aplicación.
+Los importes aparecen a 0.00 € porque las pruebas se realizaron en intervalos cortos de tiempo.
+La tarifa aplicada a vehículos residentes es de 0.002 € por minuto.
